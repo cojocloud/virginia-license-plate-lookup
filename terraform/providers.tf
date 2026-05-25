@@ -3,7 +3,7 @@ provider "aws" {
 
   default_tags {
     tags = {
-      Project     = "California-Plate-Validator"
+      Project     = "Virginia-Plate-Validator"
       Environment = var.environment
       ManagedBy   = "Terraform"
       Repository  = "https://github.com/${var.github_owner}/${var.github_repo_name}"

@@ -139,7 +139,7 @@ vpc_cidr            = "10.0.0.0/16"
 allowed_cidr_blocks = ["0.0.0.0/0"]
 
 github_owner     = "YOUR_GITHUB_ORG_OR_USERNAME"
-github_repo_name = "license-plate-lookup"
+github_repo_name = "virginia-license-plate-lookup"
 github_branch    = "main"
 
 dockerhub_username = ""
@@ -418,8 +418,6 @@ aws s3api delete-bucket --bucket licenses-plate-bucket --region us-east-1
 ### Application
 
 ![Virginia License Plate Validator](images/app.png)
-
-<br><br><br>
 
 ---
 

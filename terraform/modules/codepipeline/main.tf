@@ -228,7 +228,7 @@ resource "aws_iam_role_policy" "codepipeline" {
 # CodeBuild Project
 resource "aws_codebuild_project" "main" {
   name          = "${var.project_name}-build-${var.environment}"
-  description   = "Build and deploy California Plate Validator"
+  description   = "Build and deploy Virginia Plate Validator"
   service_role  = aws_iam_role.codebuild.arn
   build_timeout = var.build_timeout
 
